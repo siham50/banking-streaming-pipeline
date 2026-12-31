@@ -433,8 +433,6 @@ Azure connection strings and SAS tokens must be supplied through secure configur
 
 Data Engineering | Cloud Computing | Distributed Data Processing
 
-Engineering Student — ENSA Tétouan
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siham-el-maaroufi-66ba83376/)
 
 ---
