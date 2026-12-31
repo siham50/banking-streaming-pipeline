@@ -1,7 +1,7 @@
 
 # Real-Time Banking Transactions | Azure Data Engineering
 
-> From raw banking events to actionable financial insights — an end-to-end cloud data engineering pipeline combining batch and real-time streaming processing.
+> From raw banking events to actionable financial insights, an end-to-end cloud data engineering pipeline combining batch and real-time streaming processing.
 
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
